@@ -823,7 +823,7 @@
                                     </h2>
                                     <div class="mb-4">
                                 <span class="mb-3 mt-3 text-lg font-bold uppercase text-orange-500 sm:text-xl">
-                                  Enrollment Steps
+                                  Enrollment
                                 </span>
                                         <p class="text-lg lg:text-base mb-2 font-medium text-gray-700 dark:text-gray-300">
                                             The course in self-paced mode is also available as a free add-on to RapidStrategy AI-native Strategy Management online application.
