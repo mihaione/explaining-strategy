@@ -819,16 +819,15 @@
                             <div class="w-full mt-4 px-6 lg:w-1/2 vertical-align-top">
                                 <div class="inset-y-0 left-0 text-black dark:text-white">
                                     <h2 class="mb-3 text-3xl font-lg font-thin leading-tight md:text-[45px]">
-                                        Get Onboard!
+                                        Self-paced Course
                                     </h2>
                                     <div class="mb-4">
                                 <span class="mb-3 mt-3 text-lg font-bold uppercase text-orange-500 sm:text-xl">
                                   Enrollment Steps
                                 </span>
                                         <p class="text-lg lg:text-base mb-4 font-medium text-gray-700 dark:text-gray-300">
-                                            Subscribe to a team package of RapidStrategy <a href="https://rapidstrategy.ai" class="text-orange-500 hover:text-orange hover:underline">RapidStrategy</a>.
-                                        </p>
-                                        <p class="text-lg lg:text-base mb-2 font-medium text-gray-700 dark:text-gray-300">
+                                            The course in self-paced mode is also available as a free add-on to RapidStrategy AI-native Strategy Management online application.
+                                            To access it, subscribe to a team package of RapidStrategy <a href="https://rapidstrategy.ai" class="text-orange-500 hover:text-orange hover:underline">RapidStrategy</a>.
                                             Follow the instructions to join the course at any time that suits you.
                                         </p>
                                     </div>
